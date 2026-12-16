@@ -41,7 +41,13 @@ class _GroceryFormState extends State<GroceryForm> {
     //  1 - Create a grocery with the name, quantity and category
     //  2 - Send it back to the GroceryScreen and close the form
 
-    final newGrocery = Grocery(name: itenName, quantity: int.parse(itemQuantity), category: itemCategory);
+    final newGrocery = Grocery
+    (
+      name: itenName,
+     quantity: int.parse(itemQuantity),
+      category: itemCategory
+      );
+      //close the sheet and return to grocery screen with the new grocery
     Navigator.pop<Grocery>(context, newGrocery); 
   }
   

@@ -33,8 +33,7 @@ class _GroceryScreenState extends State<GroceryScreen> {
       );
       if(newGrocery == null) return;
       widget.groceryService.addGrocery(newGrocery);
-      setState(() {
-      });
+
 }
     //___________________________________
   
